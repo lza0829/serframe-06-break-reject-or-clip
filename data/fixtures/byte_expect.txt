@@ -1,0 +1,5 @@
+A5 OK
+3C OK
+00 OK
+FF OK
+55 OK

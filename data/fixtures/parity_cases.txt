@@ -1,0 +1,3 @@
+even A5 expect_ok
+odd 12 expect_ok
+mismatch 55 expect_bad

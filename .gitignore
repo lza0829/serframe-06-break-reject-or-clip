@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Frontend dependencies / build output（Docker 构建上下文另有 frontend/.dockerignore）
+frontend/node_modules/
+frontend/dist/
+
+# 本地编辑器/系统杂项
+.DS_Store

@@ -20,3 +20,8 @@ batch_two_good
 batch_one_bad
 batch_bad_first
 batch_bad_last
+break_pos_early
+break_pos_mid
+break_pos_late
+break_pos_tail
+break_clean_control

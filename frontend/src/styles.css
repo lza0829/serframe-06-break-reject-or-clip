@@ -124,6 +124,81 @@ th, td {
 }
 th { color: var(--pine-deep); font-weight: 700; }
 
+.table-wrap { overflow-x: auto; }
+.table-caption {
+  margin: 1.15rem 0 0.1rem;
+  font-size: 0.98rem;
+  color: var(--pine-deep);
+  font-family: var(--font-display);
+}
+td.cell-bad { color: var(--bad); font-weight: 600; }
+td.cell-ok { color: var(--ok); font-weight: 600; }
+
+/* 断流口径开关 */
+.policybar { margin-bottom: 1rem; padding: 1rem 1.2rem 1.1rem; }
+.policy-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.55rem;
+  margin-bottom: 0.7rem;
+}
+.policy-head strong {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  color: var(--pine-deep);
+}
+.policy-file { color: var(--muted); font-size: 0.84rem; }
+.seg { display: flex; flex-wrap: wrap; gap: 0.6rem; }
+.seg-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.18rem;
+  background: rgba(255, 255, 255, 0.72);
+  color: var(--ink);
+  border: 1.5px solid var(--line);
+  border-radius: 14px;
+  padding: 0.55rem 0.95rem;
+  text-align: left;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+}
+.seg-btn:hover:not(:disabled) { border-color: var(--pine); }
+.seg-btn .seg-label { font-weight: 700; font-size: 1.02rem; }
+.seg-btn .seg-axes {
+  font-size: 0.76rem;
+  color: var(--muted);
+  font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+.seg-btn.active {
+  background: var(--pine);
+  border-color: var(--pine-deep);
+  color: #f4f8f3;
+  box-shadow: 0 8px 20px rgba(31, 63, 51, 0.2);
+}
+.seg-btn.active .seg-axes { color: rgba(244, 248, 243, 0.85); }
+.policy-rule { margin: 0.7rem 0 0; color: var(--muted); font-size: 0.92rem; line-height: 1.55; }
+.policy-busy { margin: 0.5rem 0 0; color: var(--pine); font-size: 0.9rem; }
+
+.actions h2 { margin-bottom: 0.3rem; }
+.action-buttons { margin-bottom: 0; }
+button.ghost {
+  background: transparent;
+  color: var(--pine-deep);
+}
+a.btnlink {
+  display: inline-block;
+  font: inherit;
+  border: 1px solid var(--pine);
+  background: transparent;
+  color: var(--pine-deep);
+  border-radius: 999px;
+  padding: 0.4rem 0.95rem;
+  text-decoration: none;
+  white-space: nowrap;
+}
+a.btnlink:hover { background: rgba(47, 93, 74, 0.08); }
+
 @media (max-width: 720px) {
   .topbrand { padding: 1.2rem 1rem 0.8rem; }
   main { padding: 1rem; }
